@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Vijay Photography - Luxury Wedding Photography Design System */
+
+@layer base {
+  :root {
+    /* Professional Photography Theme - Sage Green & Elegant Colors */
+    --background: 0 0% 98%;
+    --foreground: 150 15% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 15% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 15% 20%;
+    --primary: 150 30% 35%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 150 15% 95%;
+    --secondary-foreground: 150 15% 20%;
+    --muted: 150 10% 95%;
+    --muted-foreground: 150 10% 45%;
+    --accent: 150 20% 92%;
+    --accent-foreground: 150 15% 20%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 10% 88%;
+    --input: 150 10% 88%;
+    --ring: 150 30% 35%;
+    --radius: 0.75rem;
+
+    /* Color Palette Extensions */
+    --sage-green: 150 30% 35%;
+    --sage-light: 150 20% 85%;
+    --sage-dark: 150 40% 25%;
+    --cream-white: 45 40% 96%;
+    --warm-gray: 30 5% 85%;
+    --charcoal-dark: 150 15% 15%;
+    --stone-gray: 150 5% 60%;
+    --elegant-gold: 45 60% 55%;
+    --soft-mint: 150 25% 90%;
+
+    /* Legacy color mappings for compatibility */
+    --gold: 150 30% 35%;
+    --gold-light: 150 20% 85%;
+    --gold-dark: 150 40% 25%;
+    --burgundy: 150 30% 35%;
+    --burgundy-light: 150 20% 85%;
+    --burgundy-dark: 150 40% 25%;
+    --cream: 45 40% 96%;
+    --cream-dark: 45 30% 90%;
+    --charcoal: 150 15% 15%;
+    --charcoal-light: 150 15% 25%;
+
+    /* Professional gradients */
+    --gradient-sage: linear-gradient(135deg, hsl(150 30% 35%) 0%, hsl(150 20% 85%) 100%);
+    --gradient-elegant: linear-gradient(135deg, hsl(45 40% 96%), hsl(150 25% 90%));
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(45 40% 96%) 100%);
+    --gradient-overlay: linear-gradient(180deg, transparent 0%, hsl(150 15% 15% / 0.3) 100%);
+
+    /* Elegant shadows */
+    --shadow-sage: 0 10px 30px -10px hsl(150 30% 35% / 0.2), 0 0 0 1px hsl(150 30% 35% / 0.1);
+    --shadow-elegant: 0 20px 40px -10px hsl(150 15% 15% / 0.1), 0 8px 24px -8px hsl(150 30% 35% / 0.15), 0 0 0 1px hsl(150 10% 88%);
+    --shadow-card: 0 4px 6px -1px hsl(150 15% 15% / 0.05);
+
+    /* Animation curves */
+    --transition-elegant: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .light {
+    --background: 0 0% 98%;
+    --foreground: 150 15% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 15% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 15% 20%;
+    --primary: 150 30% 35%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 150 15% 95%;
+    --secondary-foreground: 150 15% 20%;
+    --muted: 150 10% 95%;
+    --muted-foreground: 150 10% 45%;
+    --accent: 150 20% 92%;
+    --accent-foreground: 150 15% 20%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 10% 88%;
+    --input: 150 10% 88%;
+    --ring: 150 30% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(0 0% 99%) 100%);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Text Effects */
+  .text-gradient-sage {
+    background: linear-gradient(135deg, hsl(var(--sage-green)), hsl(var(--sage-light)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-elegant {
+    background: linear-gradient(135deg, hsl(var(--charcoal-dark)), hsl(var(--stone-gray)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Background Effects */
+  .bg-gradient-sage {
+    background: var(--gradient-sage);
+  }
+
+  .bg-gradient-elegant {
+    background: var(--gradient-elegant);
+  }
+  
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  /* Shadow Effects */
+  .shadow-sage {
+    box-shadow: var(--shadow-sage);
+  }
+  
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .transition-elegant {
+    transition: var(--transition-elegant);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  /* Logo animation */
+  .logo-glow {
+    animation: logoGlow 3s ease-in-out infinite alternate;
+  }
+  
+  @keyframes logoGlow {
+    from {
+      filter: drop-shadow(0 0 10px hsl(var(--gold) / 0.3));
+    }
+    to {
+      filter: drop-shadow(0 0 20px hsl(var(--gold) / 0.6));
+    }
+  }
+
+  /* Parallax and scroll animations */
+  .parallax {
+    transform: translateY(var(--parallax-offset, 0));
+  }
+  
+  /* Masonry gallery styles */
+  .masonry-grid {
+    display: flex;
+    margin-left: -1rem;
+    width: auto;
+  }
+  
+  .masonry-grid-column {
+    padding-left: 1rem;
+    background-clip: padding-box;
+  }
+  
+  .masonry-grid-column > div {
+    margin-bottom: 1rem;
+  }
+
+  /* Color Utility Classes */
+  .bg-sage {
+    background-color: hsl(var(--sage-green));
+  }
+
+  .bg-cream-white {
+    background-color: hsl(var(--cream-white));
+  }
+
+  .bg-warm-gray {
+    background-color: hsl(var(--warm-gray));
+  }
+
+  .text-charcoal-dark {
+    color: hsl(var(--charcoal-dark));
+  }
+
+  .text-sage {
+    color: hsl(var(--sage-green));
+  }
+
+  .text-stone {
+    color: hsl(var(--stone-gray));
+  }
+
+  /* Professional Button Styles */
+  .btn-bordered-elegant {
+    background: transparent;
+    border: 2px solid hsl(var(--sage-green));
+    color: hsl(var(--sage-green));
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-bordered-elegant:hover {
+    background: hsl(var(--sage-green));
+    color: hsl(var(--cream-white));
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px -8px hsl(var(--sage-green) / 0.3);
+  }
+}
